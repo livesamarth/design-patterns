@@ -6,10 +6,16 @@
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
+        <module name="factory-patern" />
+        <module name="decorator-pattern (2)" />
         <module name="strategy-pattern" />
-        <module name="observer-pattern" />
-        <module name="decorator-pattern" />
+        <module name="decorator-pattern (1)" />
       </profile>
     </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="decorator-pattern" target="1.8" />
+      <module name="factory-pattern" target="1.8" />
+      <module name="observer-pattern" target="1.8" />
+    </bytecodeTargetLevel>
   </component>
 </project>
