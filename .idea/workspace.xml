@@ -41,7 +41,7 @@
     "project.structure.last.edited": "Modules",
     "project.structure.proportion": "0.15",
     "project.structure.side.proportion": "0.11198211",
-    "settings.editor.selected.configurable": "preferences.pluginManager"
+    "settings.editor.selected.configurable": "reference.settingsdialog.IDE.editor.colors"
   },
   "keyToStringList": {
     "GitStage.ChangesTree.GroupingKeys": [
@@ -133,7 +133,14 @@
       <option name="project" value="LOCAL" />
       <updated>1682600039283</updated>
     </task>
-    <option name="localTasksCounter" value="7" />
+    <task id="LOCAL-00007" summary="factory done">
+      <created>1682600881213</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1682600881213</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -144,6 +151,7 @@
     <MESSAGE value="decorator start" />
     <MESSAGE value="decorator done" />
     <MESSAGE value="factory start" />
-    <option name="LAST_COMMIT_MESSAGE" value="factory start" />
+    <MESSAGE value="factory done" />
+    <option name="LAST_COMMIT_MESSAGE" value="factory done" />
   </component>
 </project>
