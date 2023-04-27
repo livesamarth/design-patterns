@@ -9,6 +9,7 @@
         <option value="$PROJECT_DIR$/decorator-pattern/pom.xml" />
         <option value="$PROJECT_DIR$/decorator-pattern/factory-pattern/pom.xml" />
         <option value="$PROJECT_DIR$/factory-patern/pom.xml" />
+        <option value="$PROJECT_DIR$/abstract-factory-pattern/pom.xml" />
       </list>
     </option>
     <option name="ignoredFiles">

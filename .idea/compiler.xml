@@ -7,6 +7,7 @@
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
         <module name="factory-patern" />
+        <module name="abstract-factory-pattern" />
         <module name="decorator-pattern (2)" />
         <module name="strategy-pattern" />
         <module name="decorator-pattern (1)" />

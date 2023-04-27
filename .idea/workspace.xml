@@ -51,7 +51,20 @@
     ]
   }
 }]]></component>
-  <component name="RunManager">
+  <component name="RunManager" selected="Application.AbstractFactoryPattern">
+    <configuration name="AbstractFactoryPattern" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.example.AbstractFactoryPattern" />
+      <module name="abstract-factory-pattern" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="FactoryPattern" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="org.example.FactoryPattern" />
       <module name="factory-patern" />
@@ -78,6 +91,7 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.AbstractFactoryPattern" />
         <item itemvalue="Application.FactoryPattern" />
       </list>
     </recent_temporary>
@@ -140,7 +154,14 @@
       <option name="project" value="LOCAL" />
       <updated>1682600881213</updated>
     </task>
-    <option name="localTasksCounter" value="8" />
+    <task id="LOCAL-00008" summary="factory done">
+      <created>1682600945579</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1682600945579</updated>
+    </task>
+    <option name="localTasksCounter" value="9" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -152,6 +173,7 @@
     <MESSAGE value="decorator done" />
     <MESSAGE value="factory start" />
     <MESSAGE value="factory done" />
-    <option name="LAST_COMMIT_MESSAGE" value="factory done" />
+    <MESSAGE value="abstract-factory done" />
+    <option name="LAST_COMMIT_MESSAGE" value="abstract-factory done" />
   </component>
 </project>
