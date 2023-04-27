@@ -6,7 +6,7 @@ import org.example.observer.EmailAlertObserver;
 import org.example.observer.NotificationAlertObserver;
 import org.example.observer.PhoneAlertObserver;
 
-public class Main {
+public class ObserverPattern {
     public static void main(String[] args) {
 
         StockObservable iphoneStockObservable = new IphoneStockObservable();
