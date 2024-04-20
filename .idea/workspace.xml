@@ -169,7 +169,15 @@
       <option name="project" value="LOCAL" />
       <updated>1682600945579</updated>
     </task>
-    <option name="localTasksCounter" value="9" />
+    <task id="LOCAL-00009" summary="strategy pattern readme">
+      <option name="closed" value="true" />
+      <created>1713622050697</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1713622050697</updated>
+    </task>
+    <option name="localTasksCounter" value="10" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -182,6 +190,7 @@
     <MESSAGE value="factory start" />
     <MESSAGE value="factory done" />
     <MESSAGE value="abstract-factory done" />
-    <option name="LAST_COMMIT_MESSAGE" value="abstract-factory done" />
+    <MESSAGE value="strategy pattern readme" />
+    <option name="LAST_COMMIT_MESSAGE" value="strategy pattern readme" />
   </component>
 </project>

@@ -13,6 +13,10 @@ public class PhoneAlertObserver implements NotificationAlertObserver {
     @Override
     public void update() {
         int updatedStockCount = observable.getStockCount();
+        notify(updatedStockCount);
+    }
+
+    public void notify(int updatedStockCount) {
         System.out.println("Mobile Alert: Product is in stock, hurry up! StockCount: " + updatedStockCount);
     }
 }
