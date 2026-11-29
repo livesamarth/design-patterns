@@ -1,7 +1,23 @@
 
-e
-5src/main/java/org/example/AbstractFactoryPattern.java,9/1/9198aa4ba8990fb7930ee9751dc16e516713c59d
 9
 	Readme.md,0/c/0c1945d7443c2e154bd3e421c0d438bd4086d8c3
 ^
+.src/main/java/org/example/vehicle/Vehicle.java,f/a/fac5db7e8fe675ca9e856ae2fdb8e37ee69851af
+d
+4src/main/java/org/example/vehicle/SportsVehicle.java,0/6/06110d0dac2c2a358b93bc96594922d372509330
+c
+3src/main/java/org/example/vehicle/GoodsVehicle.java,5/c/5c6b9bf75c7670e5604b06e3323fed8ef840304e
+k
+;src/main/java/org/example/strategy/NormalDriveStrategy.java,a/b/ab0aeb255fc5847732d40878c64214334d097494
+e
+5src/main/java/org/example/vehicle/OffroadVehicle.java,1/3/138a342718d6a723bdd50325a859ef708ea0ae7e
+k
+;src/main/java/org/example/strategy/SportsDriveStrategy.java,3/3/336094ee966f2ec97bffc9abdbfcc7e6d9d90353
+e
+5src/main/java/org/example/strategy/DriveStrategy.java,7/5/75e71d907a6178e769e0cc5a7c396eb30018e083
+^
 .src/main/java/org/example/StrategyPattern.java,a/2/a2ad9dd1a7b7479ef7d1fb022698597ad4d4f3fb
+k
+;src/main/java/org/example/factory/LuxuryVehicleFactory.java,5/4/54e116034e15b59643ecbef9e010deea1168aa4c
+m
+=src/main/java/org/example/factory/OrdinaryVehicleFactory.java,d/e/deef687320218357c161ef3488862469be6ddf67
